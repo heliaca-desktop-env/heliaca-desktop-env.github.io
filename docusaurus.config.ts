@@ -10,9 +10,9 @@ const config: Config = {
     favicon: 'img/favicon.ico',
 
     // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
-    future: {
+    /*future: {
         v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    },
+    },*/
 
     // Set the production url of your site here
     url: 'https://heliaca-desktop-env.github.io',
@@ -35,6 +35,13 @@ const config: Config = {
         locales: ['en'],
     },
 
+     markdown: {
+            mermaid: true,
+        },
+        themes: [
+            '@docusaurus/theme-mermaid'
+        ],
+
     presets: [
         [
             'classic',
@@ -43,19 +50,20 @@ const config: Config = {
                     sidebarPath: './sidebars.ts',
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
-                    editUrl:
-                        'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+                    editUrl: '#',
                 },
                 blog: {
                     showReadingTime: true,
                     feedOptions: {
-                        type: ['rss', 'atom'],
+                        type: [
+                            'rss', 
+                            'atom'
+                        ],
                         xslt: true,
                     },
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
-                    editUrl:
-                        'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+                    editUrl: '#',
                     // Useful options to enforce blogging best practices
                     onInlineTags: 'warn',
                     onInlineAuthors: 'warn',
@@ -148,12 +156,6 @@ const config: Config = {
             theme: prismThemes.github,
             darkTheme: prismThemes.dracula,
         },
-        markdown: {
-            mermaid: true,
-        },
-        themes: [
-            '@docusaurus/theme-mermaid'
-        ]
     } satisfies Preset.ThemeConfig,
 };
 
