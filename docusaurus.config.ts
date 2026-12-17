@@ -10,9 +10,9 @@ const config: Config = {
     favicon: 'img/favicon.ico',
 
     // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
-    /*future: {
+    future: {
         v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    },*/
+    },
 
     // Set the production url of your site here
     url: 'https://heliaca-desktop-env.github.io',
@@ -22,8 +22,8 @@ const config: Config = {
 
     // GitHub pages deployment config.
     // If you aren't using GitHub pages, you don't need these.
-    organizationName: 'facebook', // Usually your GitHub org/user name.
-    projectName: 'docusaurus', // Usually your repo name.
+    organizationName: 'emmadesktop', // Usually your GitHub org/user name.
+    projectName: 'emma-desktop', // Usually your repo name.
 
     onBrokenLinks: 'throw',
 
@@ -83,10 +83,10 @@ const config: Config = {
             respectPrefersColorScheme: true,
         },
         navbar: {
-            title: 'Heliaca Desktop Environment',
+            title: 'Emma Desktop System',
             logo: {
-                alt: 'My Site Logo',
-                src: 'img/logo.svg',
+                alt: 'Emma Desktop System logo',
+                src: 'img/emma-logo.svg',
             },
             items: [
                 {
