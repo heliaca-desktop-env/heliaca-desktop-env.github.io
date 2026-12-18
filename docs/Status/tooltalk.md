@@ -59,7 +59,7 @@ default, докато не бъдат изпълнени критериите з
 ### P0 — пълният `libtt` API
 
 - Пренесени са още **0 от 221** инвентаризирани публични декларации като
-  съвместима реализация; списъкът е в [`../libs/tt-swift/C_API_COVERAGE.md`](../libs/tt-swift/C_API_COVERAGE.md).
+  съвместима реализация; списъкът е в `../libs/tt-swift/C_API_COVERAGE.md`.
 - Реализиране на всички групи `tt_*`: session/procid/context, message и
   arguments, pattern и pattern contexts, file/object операции, defaults,
   callbacks, tracing, allocation и auth API.
@@ -136,9 +136,9 @@ ToolTalk поддържа и routing между хостове/сесии и ф�
 
 ## Източници за проверка
 
-- [`libs/tt-swift/MIGRATION.md`](../libs/tt-swift/MIGRATION.md) — статусът на
+- `libs/tt-swift/MIGRATION.md` — статусът на
   прототипа и текущите completion gates.
-- [`libs/tt-swift/C_API_COVERAGE.md`](../libs/tt-swift/C_API_COVERAGE.md) —
+- `libs/tt-swift/C_API_COVERAGE.md` —
   инвентарът на 221-те публични C API декларации.
 - `cde/lib/tt/lib/mp/mp_rpc_interface.h` — legacy RPC procedure contract.
 - `libs/tt` и `cde/lib/tt` — legacy изходен код за сравнение.

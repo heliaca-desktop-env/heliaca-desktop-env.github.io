@@ -144,9 +144,9 @@ providers; kernel-dev headers не заменят това.
 
 ## Източници
 
-- [`libs/pam-swift/README.md`](../libs/pam-swift/README.md) — заявеният обхват
+- `libs/pam-swift/README.md` — заявеният обхват
   и известните ограничения на Swift пакета.
-- [`libs/pam-swift/Package.swift`](../libs/pam-swift/Package.swift) — текущият
+- `libs/pam-swift/Package.swift` — текущият
   shared library target.
 - `libs/pam-swift/Sources/PAMCore` — Swift core, parser, stack и C ABI bridge.
 - `libs/pam/libpam` — legacy C framework и публичните CDE headers.
